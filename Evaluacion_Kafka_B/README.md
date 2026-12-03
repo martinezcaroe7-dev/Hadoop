@@ -15,4 +15,5 @@ Estaciones sin bicicletas y porcentaje de estaciones sin bicicletas (observacion
 4. Indicadores: spark-submit procesamiento_spark.py indicadores
 
 ## Dashboard
-PEGAR_LINK_DE_LOOKER
+https://datastudio.google.com/reporting/f297e19e-0893-41e9-89e9-99c7c78c0ae6
+
